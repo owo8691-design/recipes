@@ -3,4 +3,4 @@
 * avocado
 * lime
 * salt
-## INstuctions
+## Instuctions
